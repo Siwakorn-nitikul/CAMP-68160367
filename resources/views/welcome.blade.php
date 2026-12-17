@@ -18,7 +18,7 @@
         <h1>WORKSHOP #HTML - FORM</h1>
 
         <!-- ชื่อ -->
-        <label for="fname">ชื่อ:</label>
+        <label for="fname">ชื่อจริง:</label>
         <input type="text" id="fname" name="fname">
         <br><br>
 
